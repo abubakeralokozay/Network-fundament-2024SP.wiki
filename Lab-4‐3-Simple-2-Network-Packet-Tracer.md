@@ -1,0 +1,3 @@
+made a connection with one router and two switches and a lapton and a server. after setting up the network used simulation mode by pinging the server from the laptop and then researching the packet inbound and outbound from source to destination.
+by going to setting typing the default gateway and then going to interface typing the ip address and subnet mask.
+good and useful tips in packet tracer is that you can speed the time of connection and check every single step of pinging a pc and researching the packet.
