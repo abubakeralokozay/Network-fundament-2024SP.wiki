@@ -1,0 +1,2 @@
+First of all we made a connection between switch and four computers
+used arp -a command to see the mac address and then setup the connection and ping the computers to make sure it is well connected and running.
