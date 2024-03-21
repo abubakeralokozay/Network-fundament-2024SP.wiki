@@ -1,0 +1,1 @@
+First of configured the router by starting adding three modules to the router, then configured the router and connected it with proper lines and then configured the workstation and pinged the computers and then add the sniffers, investigate the sniffers.
