@@ -1,0 +1,1 @@
+We started by going to CLI typed enable and then config terminal next typed version 2 and then the network address pinged every computer in the network and also investigated  the the the packet in a rip routing lab as well.
